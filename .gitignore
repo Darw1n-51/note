@@ -1,0 +1,10 @@
+# Obsidian 工作区与缓存（多设备易冲突，不上传）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/obsidian-git/data.json
+
+# 系统文件
+.trash/
+.DS_Store
+Thumbs.db
